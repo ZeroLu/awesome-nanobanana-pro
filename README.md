@@ -494,6 +494,40 @@ Mood & Style:
 ```
 *Source: AmirMušić ([@AmirMushich](https://x.com/AmirMushich)) - [Post](https://x.com/AmirMushich/status/1974767431714304456)*
 
+
+### 1.18. Theatrical Makoto Shinkai Christmas Eve Convenience Store (JSON Anti-Lo-Fi Lighting)
+*Breaks Nano Banana Pro out of flat yellow "Lo-Fi wallpaper" clichés using explicit `lighting_physics` falloff and `forbidden_look` constraints for theatrical 2D anime cinematography.*
+
+<img width="480" alt="Christmas Eve Anime Keyframe" src="https://github.com/user-attachments/assets/e9ffb13b-ff67-4ab6-850a-454825124509" />
+
+**Prompt:**
+```json
+{
+  "style": {
+    "aesthetic": "high-budget theatrical Japanese anime feature film still in the exact visual language of CoMix Wave Films (Makoto Shinkai, Garden of Words, 5 Centimeters Per Second)",
+    "rendering": "hand-painted gouache background art, ultra-refined cel character shading, delicate chromatic aberration on highlights, subtle 35mm theatrical film grain",
+    "forbidden_look": "NOT flat yellow lo-fi wallpaper, NOT bright evenly lit fluorescent ceiling, NOT cartoonish thick outlines, NOT leaning chin on window sill"
+  },
+  "composition_and_camera": {
+    "camera_position": "INSIDE the quiet dim convenience store at 11:58 PM, positioned slightly behind and to the side of the wooden checkout counter, looking diagonally across the counter toward the massive floor-to-ceiling glass entrance doors and snowy dark blue street outside",
+    "lens": "35mm anamorphic anime cinema lens, shallow depth of field, sharp focus on the clerk in midground, soft glowing bokeh on distant streetlights and swirling snow outside the glass"
+  },
+  "lighting_physics": {
+    "contrast": "dramatic high-contrast theatrical lighting with deep cool shadowed corners and rapid light falloff",
+    "key_light": "one warm golden amber practical counter lamp illuminating the clerk's hands, cream knit sleeve, and miniature Christmas tree on the dark wooden counter",
+    "rim_light": "crisp icy sapphire-blue night light streaming through the tall glass storefront, carving a razor-sharp cool rim highlight along her cheek, eyelashes, and loose dark hair strands"
+  },
+  "subject": {
+    "character": "22-year-old Japanese female night-shift clerk with messy loose dark chestnut hair bun, tired gentle eyes, wearing an oversized cream cable-knit sweater under a dark forest-green apron",
+    "pose": "standing naturally behind the interior counter wiping a warm mug while turning in 3/4 side profile to gaze out through the glass sliding doors at the falling snow"
+  },
+  "constraints": {
+    "text": "ZERO garbled Japanese or English posters, ZERO brand logos",
+    "continuity": "strictly 2D theatrical anime cinema frame, zero 3D CGI plastic sheen"
+  }
+}
+```
+*Source: Filmhouse ([@filmhouse_jd](https://x.com/filmhouse_jd)) - [Post](https://x.com/filmhouse_jd/status/2135352061751681228)*
 ---
 
 ## 2. Creative Experiments
