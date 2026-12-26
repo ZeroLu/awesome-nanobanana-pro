@@ -1477,6 +1477,20 @@ Show me how this room would look with furniture in it
 ```
 *Source: [@NanoBanana](https://x.com/NanoBanana/status/1994483569625022487)*
 
+### 4.5. Multi-Lighting Product Consistency Set
+*Preserves exact product geometry and printed label typography across studio lighting setups for e-commerce catalogs.*
+<p align="center">
+  <img width="260" alt="Reference Product" src="https://raw.githubusercontent.com/elizabeth993300-del/prompt-showcase-assets/main/nano-banana-pro/01-product-ref.png" />
+  <img width="260" alt="Window Light Studio" src="https://raw.githubusercontent.com/elizabeth993300-del/prompt-showcase-assets/main/nano-banana-pro/02-product-window-light.png" />
+  <img width="260" alt="Moody Dark Studio" src="https://raw.githubusercontent.com/elizabeth993300-del/prompt-showcase-assets/main/nano-banana-pro/03-product-moody-studio.png" />
+</p>
+
+**Prompt:**
+```text
+Keep the exact product shape, printed label typography, cap proportions, and frosted amber glass texture from the reference image unchanged. Place this serum bottle on a textured travertine stone pedestal with soft directional morning window side-lighting, subtle natural contact shadow, warm neutral studio backdrop, shot on an 85mm macro lens at f/4, crisp commercial focus, photorealistic e-commerce studio photography.
+```
+*Source: [Fooocus.one](https://fooocus.one/nano-banana-pro)*
+
 ---
 
 ## 5. Workplace & Productivity
